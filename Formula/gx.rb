@@ -1,25 +1,25 @@
 class Gx < Formula
   desc "GX is a smart git CLI"
   homepage "https://github.com/reckerp/gx"
-  version "0.6.0"
+  version "0.6.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/reckerp/gx/releases/download/v0.6.0/gx-aarch64-apple-darwin.tar.xz"
-      sha256 "579609cb0bf81ea16f289bf54c8e49d2fcf5c4175973ced525405bbe51ab1dda"
+      url "https://github.com/reckerp/gx/releases/download/v0.6.1/gx-aarch64-apple-darwin.tar.xz"
+      sha256 "f9c2df9b6b2ec8b0600982130b9863818f11c71f4d4c1f8ded5a45dc5d4a72b6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/reckerp/gx/releases/download/v0.6.0/gx-x86_64-apple-darwin.tar.xz"
-      sha256 "824ea2561dd84c62f1b6de5b11f81ac010f1d8da60eaa628f3e15a204e7081e9"
+      url "https://github.com/reckerp/gx/releases/download/v0.6.1/gx-x86_64-apple-darwin.tar.xz"
+      sha256 "e444381c81b3b277dacc6cdb2eee320d73a68c77077acf5aef632231d5d2739c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/reckerp/gx/releases/download/v0.6.0/gx-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a8bf8f1f923a6d873d8bf396fe447ba6303fef55babe8b0b0653d462b212a3bb"
+      url "https://github.com/reckerp/gx/releases/download/v0.6.1/gx-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d58ae815930f260d5207497b779789088cefbe6224b2241c9eb246b2ac7d87ac"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/reckerp/gx/releases/download/v0.6.0/gx-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1b7455b9dfdb80deda5968448ff3375c5825f60b736fe62a7fe529756fb8bdff"
+      url "https://github.com/reckerp/gx/releases/download/v0.6.1/gx-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "48148ebd7439e02baa4444d574c67e457df64870f18b5d15bebb33a1943dcee4"
     end
   end
 
