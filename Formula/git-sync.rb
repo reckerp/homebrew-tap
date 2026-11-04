@@ -5,13 +5,13 @@
 class GitSync < Formula
   desc "Declare your git repositories in TOML and keep them cloned and up to date."
   homepage "https://github.com/reckerp/git-sync"
-  version "0.1.0"
+  version "0.1.1"
 
   depends_on "git"
 
   on_macos do
-    url "https://github.com/reckerp/git-sync/releases/download/v0.1.0/git-sync_Darwin_all.tar.gz"
-    sha256 "c2a9a339cf5dad1a21f5c84b1ef050c36e6754615d0e3c0153c727f2b30567e7"
+    url "https://github.com/reckerp/git-sync/releases/download/v0.1.1/git-sync_Darwin_all.tar.gz"
+    sha256 "244db1becc4b6c3d7058aeddee61d1bccbd4beca222b681877350f0d2948e681"
 
     define_method(:install) do
       bin.install "git-sync"
@@ -20,15 +20,15 @@ class GitSync < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/reckerp/git-sync/releases/download/v0.1.0/git-sync_Linux_x86_64.tar.gz"
-      sha256 "c65326d45b27092a34d86e2f840905dab22f00bdca9a6068fb7063daa69a8808"
+      url "https://github.com/reckerp/git-sync/releases/download/v0.1.1/git-sync_Linux_x86_64.tar.gz"
+      sha256 "e08fec5d15b57a8a0326a6407c4a7f424c595dfb41702a99ec48f0ed968b9497"
       define_method(:install) do
         bin.install "git-sync"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/reckerp/git-sync/releases/download/v0.1.0/git-sync_Linux_arm64.tar.gz"
-      sha256 "2a021d6579583454d88894950dd522d9d4ad61bf737c11b79f27fecf60025053"
+      url "https://github.com/reckerp/git-sync/releases/download/v0.1.1/git-sync_Linux_arm64.tar.gz"
+      sha256 "0633e7b4711dceb772794819f1084df56a0348a54ae2e8005d88c33f38583579"
       define_method(:install) do
         bin.install "git-sync"
       end
