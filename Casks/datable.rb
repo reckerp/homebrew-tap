@@ -9,7 +9,7 @@ cask "datable" do
   homepage "https://github.com/reckerp/homebrew-tap"
 
   depends_on macos: :monterey
-  conflicts_with cask: "datable-nightly"
+  conflicts_with cask: "datable@nightly"
 
   app "datable.app"
 end
